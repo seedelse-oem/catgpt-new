@@ -1,0 +1,4 @@
+flask
+requests
+numpy
+# 他の必要なパッケージを追加
